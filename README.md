@@ -2,7 +2,7 @@
 
 ---
 
-- https://github.com/xenosM/Github_User_Activity_Tracker
+- https://roadmap.sh/projects/github-user-activity
 
 # HOW TO RUN
 
